@@ -662,7 +662,7 @@ public class TsbsTest {
                 Map<String, Object> testResult = new LinkedHashMap<>();
                 testResult.put("scenarioId", result.scenarioId);
                 testResult.put("classification", result.classification);
-                testResult.put("records", result.recordsProcessed);
+                testResult.put("recordsOutput", result.recordsProcessed);
                 testResult.put("recordsInput", result.recordsInput);
                 testResult.put("throughput", String.format("%.2f", result.throughput));
                 testResult.put("startTime", timeFormat.format(new Date(result.startTime)));
